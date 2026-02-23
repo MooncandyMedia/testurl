@@ -1,0 +1,18 @@
+<VAST version="4.2">
+  <Ad id="pcn-1">
+    <InLine>
+      <AdSystem>PCN Ad Server</AdSystem>
+      <AdTitle>PCN Stinger</AdTitle>
+      <Creatives>
+        <Creative>
+          <Linear>
+            <Duration>00:00:05</Duration>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="video/mp4" width="1920" height="1080" scalable="true" maintainAspectRatio="true"><![CDATA[https://pcntvcommercials.s3.us-east-2.amazonaws.com/PCNStinger.mp4]]></MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
